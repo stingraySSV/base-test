@@ -1167,3 +1167,35 @@ These areas can help identify confusing interactions and improve transparency du
 Continue exploring the Base ecosystem from a QA perspective, focusing on transaction reliability, user protection, and clear communication.
 
 A good cross-chain experience should make complex blockchain operations understandable, predictable, and easy to track.
+
+
+
+## Day 85 — Evaluating Transaction Signing and Permission Requests in Web3
+
+### What I learned
+
+Web3 applications often require users to sign messages, approve token spending, or confirm blockchain transactions.
+
+These actions may look similar in a wallet interface, but they can have very different consequences. Users should understand exactly what they are approving before signing anything.
+
+Clear permission requests are essential for building trust and helping users avoid unwanted interactions with smart contracts.
+
+### What I explored
+
+I outlined several areas for evaluating signing and permission flows:
+
+- **Action clarity:** Does the application explain why a signature or approval is required?
+- **Permission scope:** Can users understand what permissions they are granting?
+- **Spending limits:** Are token approval amounts clearly displayed?
+- **Contract information:** Is the destination contract address available for verification?
+- **Warning messages:** Are potentially risky or unusual requests communicated clearly?
+- **User control:** Can users reject a request without confusing errors or unexpected behavior?
+- **Revoking permissions:** Does the application help users understand how previously granted approvals can be managed?
+
+These checks can help identify unclear permission requests and improve user awareness before important wallet interactions.
+
+### Next goal
+
+Continue exploring security-related aspects of Web3 usability, focusing on how applications communicate risks and give users control over their onchain actions.
+
+A trustworthy Web3 experience should never make users guess what they are signing or approving.
