@@ -1199,3 +1199,32 @@ These checks can help identify unclear permission requests and improve user awar
 Continue exploring security-related aspects of Web3 usability, focusing on how applications communicate risks and give users control over their onchain actions.
 
 A trustworthy Web3 experience should never make users guess what they are signing or approving.
+
+
+
+## Day 86 — Evaluating Phishing Protection in Web3 Applications
+
+### What I learned
+
+Web3 users often interact with decentralized applications by connecting their wallets and signing transactions. This makes website authenticity and phishing protection especially important.
+
+A fake website can imitate a legitimate application and attempt to trick users into connecting a wallet, revealing sensitive information, or approving malicious transactions.
+
+Security should not depend entirely on users recognizing threats themselves. Applications and ecosystem tools should provide clear warnings and make verification easier.
+
+### What I explored
+
+I outlined several areas for evaluating phishing protection:
+
+- **Domain visibility:** Is the website address easy to identify and verify?
+- **Suspicious links:** Are potentially dangerous external links clearly flagged?
+- **Wallet connection warnings:** Are users reminded to verify the application before connecting?
+- **Impersonation risks:** Are there clear ways to distinguish official projects from copycat websites?
+- **Security notifications:** Are warnings understandable and visible before users take risky actions?
+- **External verification:** Can users easily find official project links and trusted information?
+- **Recovery guidance:** Does the application explain what users should do if they suspect a phishing attempt?
+
+These areas can help reveal gaps in security communication and make Web
+
+
+
