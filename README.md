@@ -1227,4 +1227,35 @@ I outlined several areas for evaluating phishing protection:
 These areas can help reveal gaps in security communication and make Web
 
 
+## Day 87 — Evaluating DeFi Portfolio Tracking and Position Accuracy
+
+### What I learned
+
+DeFi applications often allow users to manage assets across multiple protocols, liquidity pools, and lending markets. Keeping track of these positions can become complicated, especially when balances and values change frequently.
+
+Accurate portfolio information is essential for making informed decisions. If an application displays outdated balances, incorrect values, or incomplete position details, users may misunderstand their financial situation.
+
+For QA contributors, evaluating portfolio tracking means checking not only visual consistency but also the accuracy and clarity of the information presented.
+
+### What I explored
+
+I outlined several areas for reviewing DeFi portfolio experiences:
+
+- **Balance accuracy:** Are token balances displayed consistently with onchain data?
+- **Position visibility:** Can users easily identify their deposits, supplied assets, and borrowed amounts?
+- **Value calculations:** Are portfolio values and token prices presented clearly?
+- **Data freshness:** Does the interface communicate when information was last updated?
+- **Network separation:** Are assets from different blockchain networks clearly distinguished?
+- **Position changes:** Are deposits, withdrawals, and other position updates reflected correctly?
+- **Risk information:** Are important details such as collateral ratios and liquidation risks easy to understand?
+
+These areas can help identify misleading displays, outdated information, and usability issues in DeFi dashboards.
+
+### Next goal
+
+Continue exploring how Web3 applications present complex financial information, with a focus on accuracy, transparency, and user confidence.
+
+A reliable DeFi dashboard should help users understand what
+
+
 
