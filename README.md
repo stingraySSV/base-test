@@ -1258,4 +1258,35 @@ Continue exploring how Web3 applications present complex financial information, 
 A reliable DeFi dashboard should help users understand what
 
 
+## Day 88 — Evaluating DeFi Alerts and Risk Notifications
+
+### What I learned
+
+DeFi positions can change quickly due to market movements, price fluctuations, and protocol activity. Users may need timely notifications when something important happens to their assets or positions.
+
+Well-designed alerts can help users stay informed about collateral levels, liquidation risks, transaction updates, and other significant events.
+
+However, notifications must be accurate, relevant, and easy to understand. Too many unnecessary alerts can overwhelm users, while delayed or unclear warnings may prevent them from responding in time.
+
+### What I explored
+
+I outlined several areas for evaluating DeFi notification systems:
+
+- **Alert accuracy:** Does the application provide notifications based on relevant events?
+- **Timeliness:** Are important changes communicated without unnecessary delays?
+- **Risk warnings:** Are users clearly informed when their positions approach critical thresholds?
+- **Notification clarity:** Does each alert explain what happened and why it matters?
+- **Actionable guidance:** Are users given useful information about possible next steps?
+- **Notification preferences:** Can users control which alerts they receive?
+- **Delivery consistency:** Are notifications handled reliably across supported devices and platforms?
+
+These areas can help identify gaps in communication and improve the usefulness of DeFi alerts.
+
+### Next goal
+
+Continue exploring how Web3 applications help users monitor their assets and respond to important events.
+
+Effective notifications should provide the right information at the right time, helping users stay aware without creating unnecessary confusion.
+
+
 
