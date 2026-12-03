@@ -1290,3 +1290,36 @@ Effective notifications should provide the right information at the right time, 
 
 
 
+## Day 89 — Evaluating DeFi Activity Logs and Transaction Records
+
+### What I learned
+
+DeFi applications generate a continuous history of user activity, including deposits, withdrawals, swaps, token approvals, and liquidity operations.
+
+A clear activity history helps users understand what happened to their assets and verify important actions. It also makes troubleshooting easier when something goes wrong.
+
+However, transaction records must be accurate, complete, and consistent with the information available onchain.
+
+### What I explored
+
+I outlined several areas for evaluating DeFi activity logs:
+
+- **Transaction completeness:** Are all relevant user operations included in the activity history?
+- **Data accuracy:** Do displayed amounts, tokens, and transaction types match the actual operations?
+- **Timestamp clarity:** Are transaction dates and times presented consistently?
+- **Status indicators:** Can users distinguish between pending, successful, and failed transactions?
+- **Transaction details:** Are blockchain explorer links and transaction hashes easy to access?
+- **Filtering and sorting:** Can users quickly find specific operations?
+- **Historical consistency:** Does the activity history remain accurate after refreshing or reconnecting a wallet?
+
+These areas can help identify missing records, inaccurate information, and inconsistencies between application interfaces and blockchain data.
+
+### Next goal
+
+Continue exploring how DeFi applications maintain transparency and help users verify their onchain activity.
+
+A reliable activity history should give users a clear and trustworthy record of what happened to their assets.
+
+
+
+
