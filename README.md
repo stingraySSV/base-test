@@ -1322,4 +1322,31 @@ A reliable activity history should give users a clear and trustworthy record of 
 
 
 
+## Day 90 — Evaluating Lending and Borrowing Experiences in DeFi
+
+### What I learned
+
+DeFi lending protocols allow users to supply assets, earn interest, and borrow against collateral without relying on traditional financial intermediaries.
+
+These interactions involve important financial parameters, including collateral value, loan amounts, interest rates, and liquidation thresholds.
+
+Users need to understand these details before supplying assets or opening a borrowing position. Poorly presented information can lead to misunderstandings and unexpected financial risks.
+
+### What I explored
+
+I outlined several areas for evaluating DeFi lending interfaces:
+
+- **Collateral information:** Are supplied assets and their current values clearly displayed?
+- **Borrowing limits:** Can users understand how much they can borrow?
+- **Interest rate transparency:** Are borrowing and supply rates presented in an understandable format?
+- **Health factor visibility:** Is the position's health clearly communicated?
+- **Liquidation warnings:** Are potential liquidation risks explained before positions become critical?
+- **Repayment flow:** Can users easily review repayment amounts and associated fees?
+- **Position updates:** Are collateral balances, debt amounts, and interest changes reflected accurately?
+
+These areas can help identify confusing financial information and usability problems in lending applications.
+
+
+
+
 
