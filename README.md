@@ -1348,5 +1348,36 @@ These areas can help identify confusing financial information and usability prob
 
 
 
+## Day 91 — Evaluating Withdrawal Flows in DeFi Applications
+
+### What I learned
+
+Withdrawals are a fundamental part of DeFi user experience. Users should be able to retrieve their assets from lending protocols, liquidity pools, and other decentralized applications with confidence.
+
+However, withdrawal operations can involve restrictions, network fees, liquidity limitations, and additional confirmation steps.
+
+A clear withdrawal flow should explain these conditions before users approve a transaction. This helps prevent misunderstandings and makes asset management more predictable.
+
+### What I explored
+
+I outlined several areas for evaluating DeFi withdrawal experiences:
+
+- **Available balance:** Does the application display the amount users can actually withdraw?
+- **Withdrawal limits:** Are protocol restrictions and minimum amounts clearly communicated?
+- **Fee transparency:** Can users review estimated network and protocol fees?
+- **Confirmation details:** Are withdrawal amounts and destination addresses visible before signing?
+- **Processing status:** Can users distinguish between pending, successful, and failed withdrawals?
+- **Liquidity restrictions:** Are delays or temporary withdrawal limitations explained?
+- **Balance updates:** Does the application accurately update balances after a completed withdrawal?
+
+These areas can help identify confusing restrictions, inaccurate balance information, and problems in withdrawal interfaces.
+
+### Next goal
+
+Continue exploring essential DeFi user journeys, focusing on reliable asset management, transparent transaction conditions, and clear communication.
+
+A trustworthy DeFi application should make depositing and withdrawing assets equally understandable.
+
+
 
 
