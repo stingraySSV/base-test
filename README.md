@@ -1379,5 +1379,39 @@ Continue exploring essential DeFi user journeys, focusing on reliable asset mana
 A trustworthy DeFi application should make depositing and withdrawing assets equally understandable.
 
 
+## Day 92 — Evaluating Smart Contract Transparency in Web3 Applications
+
+### What I learned
+
+Smart contracts are the foundation of many decentralized applications. They define how assets move, how protocol rules are enforced, and how users interact with onchain services.
+
+For ordinary users, however, smart contract information can be difficult to understand. Applications should make important contract details accessible without overwhelming users with technical complexity.
+
+Transparency helps users verify interactions and make more informed decisions before approving transactions.
+
+### What I explored
+
+I outlined several areas for evaluating smart contract transparency:
+
+- **Contract identification:** Are relevant contract addresses easy to find?
+- **Verification status:** Can users access information about whether a contract's source code is verified?
+- **Explorer integration:** Are links to blockchain explorers available and working correctly?
+- **Protocol information:** Does the application explain the purpose of its main contracts?
+- **Permission awareness:** Can users understand which contracts they are interacting with?
+- **Network consistency:** Are contract addresses correctly associated with the selected blockchain network?
+- **Information accessibility:** Is important contract information presented in a clear and understandable way?
+
+These areas can help identify transparency gaps and make onchain interactions easier to verify.
+
+### Next goal
+
+Continue exploring how Web3 applications communicate technical information to everyday users, focusing on transparency, verification, and informed decision-making.
+
+A trustworthy decentralized application should make its onchain interactions easier to understand and verify.
+
+
+
+
+
 
 
