@@ -1475,5 +1475,37 @@ Good documentation should not simply describe how a product works. It should hel
 
 
 
+## Day 95 — Evaluating Community Support in Web3 Ecosystems
+
+### What I learned
+
+Community support is an important part of every successful Web3 ecosystem. Users often rely on Discord servers, discussion channels, FAQs, and community contributors when they need help understanding a product or resolving an issue.
+
+Good support is not just about answering questions quickly. It also requires accurate information, respectful communication, and the ability to guide users toward reliable resources.
+
+Community contributors can help bridge the gap between product teams and everyday users by identifying recurring problems and sharing useful feedback.
+
+### What I explored
+
+I outlined several areas for evaluating community support:
+
+- **Response clarity:** Are answers understandable and relevant to the user's question?
+- **Information accuracy:** Do contributors share reliable information from official sources?
+- **Response consistency:** Are similar questions answered with consistent guidance?
+- **Problem escalation:** Are complex technical issues directed to the appropriate support channels?
+- **Community accessibility:** Can newcomers easily find help and understand where to ask questions?
+- **Feedback collection:** Are recurring user concerns communicated to project teams?
+- **Support quality:** Does communication remain respectful, constructive, and helpful?
+
+These areas can help identify opportunities to improve community support and create a more welcoming environment.
+
+### Next goal
+
+Continue exploring the role of community contributors in Web3, focusing on useful communication, product feedback, and collaboration between users and project teams.
+
+A strong Web3 community does more than bring people together. It helps them learn, solve problems, and contribute to the ecosystem.
+
+
+
 
 
