@@ -1507,5 +1507,30 @@ A strong Web3 community does more than bring people together. It helps them lear
 
 
 
+## Day 96 — Turning Community Feedback into Product Insights
+
+### What I learned
+
+User feedback is one of the most valuable sources of information for improving Web3 products. Community discussions often reveal usability problems, confusing features, missing documentation, and recurring user difficulties.
+
+However, feedback becomes much more useful when it is properly organized and communicated.
+
+Instead of collecting random opinions, contributors can help identify common patterns, describe specific problems, and provide actionable suggestions to product teams.
+
+### What I explored
+
+I outlined several steps for turning community feedback into useful product insights:
+
+- **Feedback collection:** Gather questions, suggestions, and recurring concerns from community discussions.
+- **Problem identification:** Distinguish actual usability issues from individual preferences.
+- **Issue categorization:** Group feedback into areas such as UX, functionality, documentation, and performance.
+- **Clear descriptions:** Explain the problem, its context, and its potential impact on users.
+- **Reproducibility:** Include relevant steps and conditions when describing a technical issue.
+- **Prioritization:** Highlight problems that affect user safety, accessibility, or essential product functionality.
+- **Constructive communication:** Present suggestions in a respectful and actionable way.
+
+These practices can
+
+
 
 
