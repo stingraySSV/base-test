@@ -1533,4 +1533,24 @@ These practices can
 
 
 
+## Day 97 — Writing Actionable Bug Reports for Web3 Products
+
+### What I learned
+
+Identifying a problem is only the first step in quality assurance. A useful bug report should explain what happened, how the issue can be reproduced, and why it matters to users.
+
+In Web3 applications, clear bug reports are particularly important because issues may involve wallet connections, blockchain transactions, network behavior, or inaccurate onchain information.
+
+A well-structured report helps product teams investigate problems without wasting time trying to understand incomplete descriptions.
+
+### What I explored
+
+I outlined several essential elements of an effective Web3 bug report:
+
+- **Clear title:** Describe the issue in a short and specific way.
+- **Environment details:** Include the browser, device, wallet, and selected network when relevant.
+- **Steps to reproduce:** Provide a simple sequence of actions that may trigger the issue.
+- **Expected result:** Explain what
+
+
 
