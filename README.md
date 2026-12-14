@@ -1554,3 +1554,24 @@ I outlined several essential elements of an effective Web3 bug report:
 
 
 
+## Day 98 — Evaluating Web3 Onboarding for New Users
+
+### What I learned
+
+Onboarding is often the first real interaction users have with a Web3 application. It shapes their initial impression and determines how easily they can understand the product.
+
+For newcomers, concepts such as wallets, gas fees, blockchain networks, token approvals, and transaction signatures can feel overwhelming.
+
+A good onboarding experience should introduce these concepts gradually, explain important actions, and help users complete their first interactions with confidence.
+
+### What I explored
+
+I outlined several areas for evaluating Web3 onboarding:
+
+- **First-time experience:** Can new users understand the application's purpose without prior blockchain knowledge?
+- **Wallet setup:** Are wallet connection instructions clear and easy to follow?
+- **Network guidance:** Does the application explain which network users need and why?
+- **Transaction education:** Are gas fees and transaction confirmations explained in simple language?
+- **Security awareness:** Are users reminded to protect their recovery phrases and
+
+
