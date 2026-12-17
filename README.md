@@ -1653,3 +1653,54 @@ I am grateful for the opportunity to explore the Base ecosystem and become more 
 **100 days completed. The journey continues.**
 
 Keep building on Base. 🔵
+
+
+## Day 101 — Building Structured Test Cases for Web3 Applications
+
+### What I learned
+
+Effective QA starts with a clear understanding of what needs to be tested and what results should be expected.
+
+In Web3 applications, user interactions can involve wallet connections, network selection, token approvals, transaction signing, and blockchain confirmations.
+
+Without structured test cases, important scenarios may be overlooked. A consistent testing approach helps contributors evaluate application behavior more systematically and communicate findings clearly.
+
+### What I explored
+
+I outlined several elements of a useful Web3 test case:
+
+- **Test objective:** Define the specific feature or user interaction being evaluated.
+- **Preconditions:** Identify requirements such as a connected wallet, supported network, or available token balance.
+- **Test steps:** Describe the actions needed to reproduce the scenario.
+- **Expected result:** Explain how the application should behave.
+- **Actual result:** Record the observed behavior when a test is performed.
+- **Test evidence:** Include relevant screenshots, error messages, or transaction references when appropriate.
+- **Test status:** Classify the scenario as passed, failed, blocked, or not executed.
+
+### Example Test Scenario
+
+**Feature:** Wallet connection
+
+**Objective:** Evaluate whether a user can connect a supported wallet.
+
+**Preconditions:** A compatible wallet is installed and available.
+
+**Steps:**
+1. Open the Web3 application.
+2. Select the wallet connection option.
+3. Choose a supported wallet.
+4. Approve the connection request.
+5. Check the connected wallet address in the interface.
+
+**Expected result:** The application should connect successfully and display the correct wallet address.
+
+### Next goal
+
+Apply this structured approach when exploring specific Base ecosystem applications.
+
+The objective is to move beyond general observations and develop practical QA documentation that can support reproducible testing and actionable product feedback.
+
+Good test cases turn individual observations into a repeatable quality assurance process.
+
+
+
