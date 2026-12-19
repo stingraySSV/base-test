@@ -1739,4 +1739,41 @@ A useful product review should go beyond describing features. It should explain 
 
 
 
+## Day 103 — QA Test Scenarios for Token Swaps on Aerodrome Finance
 
+### What I learned
+
+Token swaps are one of the most common interactions in decentralized finance. Although the process may appear simple, several elements must work correctly for users to complete an exchange with confidence.
+
+A reliable swap experience depends on accurate token information, clear price estimates, transparent fees, wallet interactions, and correct transaction status updates.
+
+From a QA perspective, each stage should be evaluated separately to identify potential issues before they affect the overall user experience.
+
+### What I explored
+
+I outlined several test scenarios for reviewing the token swap experience on Aerodrome Finance:
+
+- **Token selection:** Check whether users can find and select the intended tokens.
+- **Input validation:** Review how the interface handles empty amounts, zero values, and invalid input.
+- **Price estimation:** Check whether estimated output amounts update when the input amount changes.
+- **Slippage settings:** Evaluate whether slippage options are understandable and clearly presented.
+- **Insufficient balance:** Review how the application communicates when a wallet does not have enough tokens.
+- **Transaction review:** Check whether users can review important swap details before signing.
+- **Transaction status:** Evaluate how pending, successful, and failed swaps are communicated.
+- **Balance updates:** Check whether token balances reflect completed transactions correctly.
+
+### QA Perspective
+
+These scenarios provide a structured starting point for evaluating the swap journey.
+
+During practical testing, each scenario should be documented with its preconditions, execution steps, expected result, actual result, and final status.
+
+Potential issues should be recorded separately from confirmed bugs to keep QA findings accurate and useful.
+
+### Next goal
+
+Continue developing practical QA documentation for Base ecosystem applications.
+
+Focus on executing individual scenarios, recording observable results, and turning confirmed findings into clear and actionable product feedback.
+
+A reliable swap experience should make every important step understandable, predictable, and transparent.
