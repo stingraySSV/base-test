@@ -1777,3 +1777,43 @@ Continue developing practical QA documentation for Base ecosystem applications.
 Focus on executing individual scenarios, recording observable results, and turning confirmed findings into clear and actionable product feedback.
 
 A reliable swap experience should make every important step understandable, predictable, and transparent.
+
+
+
+## Day 104 — QA Evaluation of Liquidity Management on Aerodrome Finance
+
+### What I learned
+
+Liquidity provision is an important part of decentralized finance. On Aerodrome Finance, users can provide assets to liquidity pools and receive positions that represent their contribution.
+
+Managing liquidity involves more than simply depositing tokens. Users need to understand pool requirements, deposit proportions, fees, position values, and the conditions for withdrawing their assets.
+
+A clear interface should make these operations understandable and help users make informed decisions.
+
+### What I explored
+
+I outlined several QA scenarios for evaluating liquidity management:
+
+- **Pool selection:** Are token pairs and pool information displayed clearly?
+- **Deposit requirements:** Can users understand which assets and amounts are needed?
+- **Token proportions:** Are required deposit ratios communicated accurately?
+- **Balance validation:** Does the interface handle insufficient token balances correctly?
+- **Position information:** Are deposited amounts and liquidity positions presented clearly?
+- **Fee visibility:** Can users understand applicable fees and transaction costs?
+- **Withdrawal flow:** Are available withdrawal options and conditions explained?
+- **Position updates:** Does the interface reflect changes after liquidity operations are completed?
+
+### QA Perspective
+
+Each scenario should be evaluated independently, with attention to expected behavior and observable results.
+
+Potential issues should be documented with reproducible steps and supporting evidence. Financial risks and protocol limitations should also be distinguished from interface defects.
+
+### Next goal
+
+Continue exploring Aerodrome Finance through structured QA scenarios, focusing on how users manage liquidity positions and understand the information presented by the application.
+
+Good liquidity management starts with clear information, predictable interactions, and transparent transaction conditions.
+
+
+
