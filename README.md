@@ -1817,3 +1817,37 @@ Good liquidity management starts with clear information, predictable interaction
 
 
 
+## Day 105 — Evaluating Pool Discovery and Information Clarity on Aerodrome Finance
+
+### What I learned
+
+Finding the right liquidity pool is an important part of the DeFi user journey. Before providing liquidity, users need to identify suitable pools and understand the information presented about them.
+
+A well-organized interface should make pool discovery straightforward while helping users compare available options without confusion.
+
+### What I explored
+
+I outlined several QA scenarios for evaluating pool discovery on Aerodrome Finance:
+
+- **Pool visibility:** Are available pools easy to find and navigate?
+- **Token identification:** Are token names, symbols, and pairs displayed clearly?
+- **Information consistency:** Are pool details presented in a consistent format?
+- **Sorting and filtering:** If available, do these controls behave predictably?
+- **Liquidity metrics:** Are figures such as TVL and trading volume clearly labeled?
+- **Fee and reward information:** Can users distinguish different types of pool-related returns?
+- **Data freshness:** Is it clear when displayed information was last updated, where timestamps are provided?
+- **Pool navigation:** Can users open the correct pool details without losing context?
+
+### QA Perspective
+
+Pool discovery is not just a navigation feature. It influences how users understand their options and make financial decisions.
+
+QA evaluation should focus on clarity, consistency, correct navigation, and the distinction between different financial metrics. Any confusing labels or unexpected behavior should be documented with clear reproduction steps and supporting evidence.
+
+### Next goal
+
+Continue evaluating Aerodrome Finance from the perspective of a regular user, focusing on the clarity of pool information and the overall decision-making experience.
+
+Good product discovery helps users make better-informed decisions before interacting with DeFi protocols.
+
+
